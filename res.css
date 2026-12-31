@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    background-color: white;
+    margin: 20px;
+}
+
+.resume {
+    background-color: white;
+    width: 80%;
+    margin: auto;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+    text-align:center;
+}
+
+h2 {
+    color:black;
+    border-bottom: 1px solid gray;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: darkslategray;
+}
+
+p {
+    line-height: 1.5;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+.project {
+    margin-bottom: 15px;
+}
+
+li {
+    line-height: 1.5;
+}
